@@ -44,7 +44,8 @@
       <div class="container footer-inner">
         <span class="script">Don de Soi</span>
         <p>Bibliothèque de l'amour, du partage, de l'accueil et de la bienveillance.<br />
-        12 rue des Pivoines, 75000 Ville-Fleurie &middot; <a href="mailto:bonjour@dondesoi.example">bonjour@dondesoi.example</a></p>
+        Rue de la bienveillance partagée, 415 Mandristar &middot; <a href="mailto:biblio.dds@gmail.com">biblio.dds@gmail.com</a><br />
+        Accessible en taxi brousse ou taxi moto</p>
         <p>Fait avec beaucoup d'amour &middot; <a href="admin.html">Espace bénévoles</a></p>
       </div>`;
   }
