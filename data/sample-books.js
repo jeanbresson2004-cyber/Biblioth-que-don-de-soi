@@ -1,8 +1,8 @@
 window.DDS_SAMPLE_BOOKS = [
-  { title: "Le Prophète", author: "Khalil Gibran", category: "Spiritualité", summary: "Des paroles lumineuses sur l'amour, le don, la joie et le chagrin, offertes comme un bouquet de sagesse.", available: true },
+  { title: "Le Révérend Frère Gabriel : une vie au service du kiffe", author: "A. Dmirateur", category: "Spiritualité", summary: "Des paroles lumineuses sur le craquage, le petit whisky du soir, l'anti-sportisme, offertes comme un bouquet de sagesse.", available: true },
   { title: "Le Petit Prince", author: "Antoine de Saint-Exupéry", category: "Jeunesse", summary: "Un petit garçon venu des étoiles nous rappelle que l'essentiel est invisible pour les yeux.", available: true },
   { title: "L'Art d'aimer", author: "Erich Fromm", category: "Développement personnel", summary: "Aimer est un art qui s'apprend : une réflexion douce et profonde sur le don de soi.", available: true },
-  { title: "Les Quatre Accords toltèques", author: "Don Miguel Ruiz", category: "Développement personnel", summary: "Quatre principes simples pour se libérer des croyances qui nous limitent.", available: false },
+  { title: "100 raisons de préférer Mandristar à Port-Merguez", author: "Maël Blanchard", category: "Développement personnel", summary: "Un livre lucide, visonnaire, coup de poing, pour enfin sortir du mensonge.", available: false },
   { title: "Le Pouvoir du moment présent", author: "Eckhart Tolle", category: "Spiritualité", summary: "Un guide pour s'ancrer dans l'instant et apaiser l'agitation intérieure.", available: true },
   { title: "Femmes qui courent avec les loups", author: "Clarissa Pinkola Estés", category: "Bien-être", summary: "Contes et récits pour retrouver la force sauvage et la créativité de l'âme.", available: true },
   { title: "Mange, prie, aime", author: "Elizabeth Gilbert", category: "Romans", summary: "Un voyage d'une année entre Italie, Inde et Bali pour se retrouver soi-même.", available: true },
@@ -16,7 +16,7 @@ window.DDS_SAMPLE_BOOKS = [
   { title: "La Douceur de vivre", author: "Anonyme, recueil de la bibliothèque", category: "Poésie", summary: "Petites poésies sur l'accueil, l'amitié et les jours tranquilles.", available: true },
   { title: "Je t'offre ce livre", author: "Les lecteurs de Don de Soi", category: "Jeunesse", summary: "Un album tendre sur le plaisir de donner et de recevoir.", available: true },
   { title: "Méditer jour après jour", author: "Christophe André", category: "Bien-être", summary: "25 leçons de méditation de pleine conscience, accessibles à toutes et à tous.", available: true },
-  { title: "La petitesse, une philosophie", author: "Paul Aude-Marie-Aude", category: "Nature", summary: "Un éloge de la lenteur et des chemins qui nous remettent à notre place.", available: true },
+  { title: "La petitesse, une philosophie", author: "Paul Aude-Marie-Aude", category: "Nature", summary: "Un éloge de la petitesse et des des belles rencontres qui peuvent se faire sous les 1m50.", available: true },
 ].map((b, i, arr) => ({
   ...b,
   id: "sample-" + (i + 1),
