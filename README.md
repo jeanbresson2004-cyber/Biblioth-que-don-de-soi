@@ -49,4 +49,4 @@ puis ouvrez <http://localhost:8000>.
 
 - Textes, horaires, adresse, prix du bar et détails des ateliers : directement dans les fichiers HTML.
 - Couleurs et typographies : variables en haut de `css/style.css`.
-- Adresse e-mail de contact : à remplacer (`bonjour@dondesoi.example`) dans les pages et dans `js/main.js`.
+- Adresse postale et e-mail de contact : pied de page dans `js/main.js`, carte « Nous trouver » et « Nous écrire » dans `index.html`, boutons dans `bibliotheque.html` et `ateliers.html`.
