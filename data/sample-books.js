@@ -16,7 +16,7 @@ window.DDS_SAMPLE_BOOKS = [
   { title: "La Douceur de vivre", author: "Anonyme, recueil de la bibliothèque", category: "Poésie", summary: "Petites poésies sur l'accueil, l'amitié et les jours tranquilles.", available: true },
   { title: "Je t'offre ce livre", author: "Les lecteurs de Don de Soi", category: "Jeunesse", summary: "Un album tendre sur le plaisir de donner et de recevoir.", available: true },
   { title: "Méditer jour après jour", author: "Christophe André", category: "Bien-être", summary: "25 leçons de méditation de pleine conscience, accessibles à toutes et à tous.", available: true },
-  { title: "Marcher, une philosophie", author: "Frédéric Gros", category: "Nature", summary: "Un éloge de la lenteur et des chemins qui nous remettent à notre place.", available: true },
+  { title: "La petitesse, une philosophie", author: "Paul Aude-Marie-Aude", category: "Nature", summary: "Un éloge de la lenteur et des chemins qui nous remettent à notre place.", available: true },
 ].map((b, i, arr) => ({
   ...b,
   id: "sample-" + (i + 1),
