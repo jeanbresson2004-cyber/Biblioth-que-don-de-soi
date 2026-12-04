@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La bibliothèque · Don de Soi</title>
+  <meta name="description" content="Parcourez et recherchez les livres de la bibliothèque Don de Soi." />
+  <meta name="theme-color" content="#fff8f3" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="library">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header id="site-header"></header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <p class="script">Nos étagères</p>
+        <h1>La bibliothèque</h1>
+        <p>Cherchez par titre, auteur ou thème, ou laissez-vous guider par une catégorie. Tous les livres se prêtent gratuitement.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:1rem">
+      <div class="container">
+        <div class="notice" id="notice" role="status" hidden></div>
+
+        <div class="search-bar">
+          <span class="glass" aria-hidden="true">🔍</span>
+          <input id="search" type="search" aria-label="Rechercher un livre" placeholder="Un titre, un auteur, un thème : amour, nature, poésie..." autocomplete="off" />
+        </div>
+
+        <div class="chips" id="chips" role="group" aria-label="Filtrer par catégorie"></div>
+        <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+
+        <div class="book-grid" id="book-grid"></div>
+        <p style="text-align:center;margin-top:2rem"><button class="btn btn-soft" id="more" type="button" hidden>Voir plus de livres</button></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Un livre vous manque ?</h2>
+          <p>Dites-le-nous à l'accueil : nous le chercherons, ou nous le ferons venir. Vous avez des livres qui ne demandent qu'à voyager ? Offrez-les à la maison.</p>
+          <a class="btn" href="mailto:bonjour@dondesoi.example?subject=Une suggestion de livre">Suggérer un livre</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="data/sample-books.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/library.js"></script>
+</body>
+</html>
