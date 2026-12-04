@@ -9,7 +9,7 @@ window.DDS_SAMPLE_BOOKS = [
   { title: "Le Chant des fleurs sauvages", author: "Collectif de la bibliothèque", category: "Poésie", summary: "Poèmes offerts par des lecteurs et lectrices de la maison, à lire au creux d'un fauteuil.", available: true },
   { title: "Sagesse des arbres", author: "Peter Wohlleben", category: "Nature", summary: "La vie secrète des arbres : ils communiquent, s'entraident et partagent.", available: true },
   { title: "L'Alchimiste", author: "Paulo Coelho", category: "Romans", summary: "Le voyage d'un jeune berger andalou à la recherche de sa légende personnelle.", available: false },
-  { title: "Petit traité de vie intérieure", author: "Frédéric Lenoir", category: "Spiritualité", summary: "Un petit manuel de sagesse pour cultiver la joie au quotidien.", available: true },
+  { title: "Petit traité du e prépausal", author: "Pascaline", category: "Spiritualité de la prononciation", summary: "Un petit manuel de sagesse pour cultiver une prononciation qui ouvre à plus grand que soi.", available: true },
   { title: "Les Plantes qui soignent en douceur", author: "Équipe du bar à infusions", category: "Cuisine & Infusions", summary: "Tilleul, verveine, camomille : le petit herbier des tisanes qui réconfortent.", available: true },
   { title: "Jus verts et boissons vivantes", author: "Équipe du bar à infusions", category: "Cuisine & Infusions", summary: "Des recettes de jus détox frais et colorés, faciles à refaire chez soi.", available: true },
   { title: "Là où chantent les écrevisses", author: "Delia Owens", category: "Romans", summary: "L'histoire d'une enfant du marais, entre solitude, nature et résilience.", available: true },
